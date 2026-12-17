@@ -46,8 +46,7 @@ a {
 }
 .home-link{
     text-align: center;
-    margin: auto;
-    padding: 0.5rem;
+    padding: 1rem 0.5rem;
 }
 .home-link a {
     border: 2px solid black;
@@ -63,8 +62,8 @@ p {
 }
 .title-and-image {
     background-color: #0D1B2A;
-    margin: 1em;
     padding: 2em;
-    border: 2px solid black;
-    border-radius: 20px;
+}
+a {
+    text-decoration: none;
 }
